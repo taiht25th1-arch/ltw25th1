@@ -1,3 +1,3 @@
 function Nhan() {
-    alert("Xin chào, tôi là con tê tê")
+    alert("Xin chào, tôi là con tê tê");
 }
